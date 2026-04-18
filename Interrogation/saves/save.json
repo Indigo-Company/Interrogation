@@ -1,0 +1,78 @@
+{
+  "slots": [
+    {
+      "case_idx": 0,
+      "completed": 0,
+      "dist": 95.9,
+      "battery": 100,
+      "dlg_idx": 0,
+      "nq": 0,
+      "contra": [],
+      "notebook": [],
+      "timestamp": "16.04.2026 21:21"
+    },
+    {
+      "case_idx": 0,
+      "completed": 0,
+      "dist": 100.0,
+      "battery": 100.0,
+      "dlg_idx": 0,
+      "nq": 0,
+      "contra": [],
+      "notebook": [],
+      "timestamp": ""
+    },
+    {
+      "case_idx": 0,
+      "completed": 0,
+      "dist": 100.0,
+      "battery": 100.0,
+      "dlg_idx": 0,
+      "nq": 0,
+      "contra": [],
+      "notebook": [],
+      "timestamp": ""
+    },
+    {
+      "case_idx": 0,
+      "completed": 0,
+      "dist": 100.0,
+      "battery": 100.0,
+      "dlg_idx": 0,
+      "nq": 0,
+      "contra": [],
+      "notebook": [],
+      "timestamp": ""
+    },
+    {
+      "case_idx": 0,
+      "completed": 0,
+      "dist": 100.0,
+      "battery": 100.0,
+      "dlg_idx": 0,
+      "nq": 0,
+      "contra": [],
+      "notebook": [],
+      "timestamp": ""
+    }
+  ],
+  "settings": {
+    "music_vol": 48,
+    "sfx_vol": 77,
+    "lang": "ru",
+    "keys": {
+      "talk": 101,
+      "officer": 113,
+      "flashlight": 102,
+      "notebook": 9,
+      "pause": 112
+    },
+    "res_idx": 4,
+    "fullscreen": true,
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "completed": 5
+}
